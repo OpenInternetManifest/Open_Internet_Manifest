@@ -70,11 +70,6 @@ git_commit_date: ""
 ---
 
 
----
-rvn_title: The stretching of concepts – “the Zionists” as a container
-rvn_teaser: "Earlier we saw how words lose their edge. Today one specific case: Zionism as a label for everything you dislike."
----
-
 ### RVN: The stretching of concepts – “the Zionists” as a container
 
 Earlier in this series: words start sharp, acquire moral charge and get stretched until they can mean almost anything. Racism. The letters of LGBT. Fascism. The same mechanism, again and again.
